@@ -11,4 +11,4 @@ Dataset boyutu nedeniyle Releases bölümünde yer alıyor:
 İndirdikten sonra notebook ile aynı klasöre açın.
 
 ## Kullanılan Araçlar
-Python, Pandas, Matplotlib
+Python, Pandas, Matplotlib , Seaborn
